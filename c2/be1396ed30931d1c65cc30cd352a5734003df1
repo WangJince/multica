@@ -1,0 +1,28 @@
+server/cmd/server/notification_listeners_test.go
+  s_1c4d8339c8d0fd::t_5fa8a8305c463c 1154-1220
+server/pkg/db/queries/subscriber.sql
+  s_1c4d8339c8d0fd::t_a335f24b97a0be 318-323
+server/cmd/server/notification_listeners.go
+  s_1c4d8339c8d0fd::t_6e6361c59ca175 521-532,534,551-553
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "c2be1396ed30931d1c65cc30cd352a5734003df1",
+  "prompts": {},
+  "sessions": {
+    "s_1c4d8339c8d0fd": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "c3adc828-dc64-4ce5-837f-de7d170f4f4d",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "WangJince <57859005+WangJince@users.noreply.github.com>"
+    }
+  },
+  "trace_turns": {
+    "t_5fa8a8305c463c": 2,
+    "t_6e6361c59ca175": 2,
+    "t_a335f24b97a0be": 2
+  }
+}
