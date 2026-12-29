@@ -1,0 +1,25 @@
+server/internal/daemon/gc.go
+  s_1c4d8339c8d0fd::t_3a7fed1f212fb5 2573-2574,2610-2611
+server/internal/daemon/gc_test.go
+  s_1c4d8339c8d0fd::t_7af691e2dc4278 2297-2303,2311-2312,2329-2338,2343,2346,2348,2378,2380,2384-2386,2401,2447-2449,2453-2455
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "8d56fbbf258fb421e9beb1600637c9df1ab223e3",
+  "prompts": {},
+  "sessions": {
+    "s_1c4d8339c8d0fd": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "c3adc828-dc64-4ce5-837f-de7d170f4f4d",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "WangJince <57859005+WangJince@users.noreply.github.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3a7fed1f212fb5": 2,
+    "t_7af691e2dc4278": 2
+  }
+}
