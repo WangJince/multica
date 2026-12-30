@@ -1,0 +1,52 @@
+server/internal/service/builtin_skills/multica-platform/references/skill-import.md
+  s_1c4d8339c8d0fd::t_f684c8f47ed4ed 327-328
+server/cmd/multica/cmd_skill_version_test.go
+  s_1c4d8339c8d0fd::t_32a768a7ebeebe 1-442
+apps/docs/content/docs/cli.ja.mdx
+  s_1c4d8339c8d0fd::t_013810622924f1 318-319,631
+server/cmd/multica/cmd_skill_version.go
+  s_1c4d8339c8d0fd::t_60617c43f6c873 1-141
+server/cmd/multica/cmd_skill.go
+  s_1c4d8339c8d0fd::t_c625f90765ce4b 355-358
+apps/docs/content/docs/cli.pt-BR.mdx
+  s_1c4d8339c8d0fd::t_a75205c9a4828d 318-319,639
+apps/docs/content/docs/cli.mdx
+  s_1c4d8339c8d0fd::t_6636a2990e7755 318-319,654
+apps/docs/content/docs/cli.zh-Hant.mdx
+  s_1c4d8339c8d0fd::t_6f4d3407ea21a5 309-310,622
+apps/docs/content/docs/cli.fr.mdx
+  s_1c4d8339c8d0fd::t_7ac355b8b3bff6 318-319,639
+apps/docs/content/docs/cli.zh.mdx
+  s_1c4d8339c8d0fd::t_0f1da91019a433 318-319,631
+apps/docs/content/docs/cli.ko.mdx
+  s_1c4d8339c8d0fd::t_5b418df5c6b349 318-319,631
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "2fea982212f637515d71c2d90a46b20333e4b018",
+  "prompts": {},
+  "sessions": {
+    "s_1c4d8339c8d0fd": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "c3adc828-dc64-4ce5-837f-de7d170f4f4d",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "WangJince <57859005+WangJince@users.noreply.github.com>"
+    }
+  },
+  "trace_turns": {
+    "t_013810622924f1": 2,
+    "t_0f1da91019a433": 2,
+    "t_32a768a7ebeebe": 2,
+    "t_5b418df5c6b349": 2,
+    "t_60617c43f6c873": 2,
+    "t_6636a2990e7755": 2,
+    "t_6f4d3407ea21a5": 2,
+    "t_7ac355b8b3bff6": 2,
+    "t_a75205c9a4828d": 2,
+    "t_c625f90765ce4b": 2,
+    "t_f684c8f47ed4ed": 2
+  }
+}
