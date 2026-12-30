@@ -1,0 +1,55 @@
+apps/docs/content/docs/inbox.fr.mdx
+  s_1c4d8339c8d0fd::t_8630a03aaec2a0 50
+apps/docs/content/docs/inbox.pt-BR.mdx
+  s_1c4d8339c8d0fd::t_47714bbd6c4a0e 50
+server/internal/handler/subscriber_undo_test.go
+  s_1c4d8339c8d0fd::t_4ea4c854f75d14 104-168
+apps/docs/content/docs/inbox.mdx
+  s_1c4d8339c8d0fd::t_b030e0495cadda 50
+server/pkg/db/queries/subscriber.sql
+  s_1c4d8339c8d0fd::t_75c8cd27a648b1 174-181,191-192,196-210,222-226,333-346
+server/cmd/server/notification_listeners_test.go
+  s_1c4d8339c8d0fd::t_dd3348d2c6313e 6,13,1223-1394
+  s_1c4d8339c8d0fd::t_c35b119611b42d 1395
+server/cmd/server/notification_listeners.go
+  s_1c4d8339c8d0fd::t_56525987a8a179 522,696-707
+apps/docs/content/docs/inbox.ko.mdx
+  s_1c4d8339c8d0fd::t_ba75ab1e28e70b 50
+apps/docs/content/docs/inbox.zh-Hant.mdx
+  s_1c4d8339c8d0fd::t_50da7a85d9a5e9 50
+apps/docs/content/docs/inbox.zh.mdx
+  s_1c4d8339c8d0fd::t_d1e15e8bff5363 50
+apps/docs/content/docs/inbox.ja.mdx
+  s_1c4d8339c8d0fd::t_47ddbaf0d67f22 50
+server/pkg/db/generated/subscriber.sql.go
+  s_1c4d8339c8d0fd::t_5ef2500e01008e 353-356,359-360,365,367-376,379,387-398,401-409,554-556,560-561,563-579,581,586,596-603,605,685-689
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "84fdc2671ec8f6970364890aace3dfb7181193c2",
+  "prompts": {},
+  "sessions": {
+    "s_1c4d8339c8d0fd": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "c3adc828-dc64-4ce5-837f-de7d170f4f4d",
+        "model": "gemini-4-neon-high"
+      },
+      "human_author": "WangJince <57859005+WangJince@users.noreply.github.com>"
+    }
+  },
+  "trace_turns": {
+    "t_47714bbd6c4a0e": 7,
+    "t_47ddbaf0d67f22": 7,
+    "t_4ea4c854f75d14": 7,
+    "t_50da7a85d9a5e9": 7,
+    "t_56525987a8a179": 7,
+    "t_75c8cd27a648b1": 7,
+    "t_8630a03aaec2a0": 7,
+    "t_b030e0495cadda": 7,
+    "t_ba75ab1e28e70b": 7,
+    "t_d1e15e8bff5363": 7,
+    "t_dd3348d2c6313e": 7
+  }
+}
